@@ -13,7 +13,7 @@ This is a connection limit issue inside peewee. It can be resolved with `--db-ma
 
 Seems to happen to me when I run inside a virtualenv.  I don't know why, and didn't spend any time trying to solve it.
 
-**Q.  DB queue is > 50 (xx); try increasing --db-threads  
+**Q.  DB queue is > 50 (xx); try increasing --db-threads**  
 Try increasing --db-threads
 
 
