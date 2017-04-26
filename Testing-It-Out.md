@@ -46,7 +46,7 @@ It worked? Now take a look at the options for fine tuning your test.
                             delay between sends
 
 `Iterations` will loop through generating pokemon, pokestops, and gym data however many times you've specified.  
-`Minutes` will end after the amount of minutes you specified in case you want to do a timed test, versus an iteration test.  
+`Minutes` will end after the amount of minutes you specified in case you want to do a timed test, versus an iteration test.  If you want a timed test, make iterations very large.
 `Delay` will pause between iterations (.05 s by default)  
 
 With these options, combined with running the application multiple times will be able to create a substantial load for you to benchmark your capabilities.
