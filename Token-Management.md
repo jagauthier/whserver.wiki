@@ -9,7 +9,8 @@ Report existing tokens in the database:
 
 
 Add a token  
-`whserver -g Jason`    
+`whserver -g Jason`  
+
      Generating authorization token for Jason
      Authorization token for Jason is: GGz90TO6YlUZcKehFH9MImKfI7U1LcME
 
