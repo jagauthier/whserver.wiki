@@ -24,4 +24,4 @@ Remove a token:
 
 Tokens are stored in a database table and are never deleted by the application. It's always a good idea to make backups of your databases.
 
-If you are scanning multiple cities, you could assign one token per city for organization, or other interesting information.  Of you can assign just one.
+If you are scanning multiple cities, you could assign one token per city for organization, or other interesting information.  Or you can assign just one.  There's information is reported when [runtime statistics](https://github.com/jagauthier/whserver/wiki/Runtime-Statistics) are enabled.
