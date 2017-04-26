@@ -17,15 +17,15 @@ As it is, running it now will not be useful.  In order to send to the webhook, y
 This will serve as a deterrent for webhook poisoning.
 
 When generating a token you must supply a human readable name (if you want to read it later).
-`./whserver -g <name>`
+`./whserver -g <name>`  
 Name could be:  Mike, Dave, or, if you are doing this to aggregate your own data it could be a City.
 You'll see how this is useful later.
 
 Tokens are stored in a database table and are never deleted buy the application.
 
 So, an example:
-`./whserver.py -g Jason
-Generating authorization token for Jason
+`./whserver.py -g Jason  
+Generating authorization token for Jason  
 Authorization token for Jason is: GGz90TO6YlUZcKehFH9MImKfI7U1LcME`
 
 Now, I can set my webhook to point to `http://hostname|ip:port/GGz90TO6YlUZcKehFH9MImKfI7U1LcME`
