@@ -1,6 +1,7 @@
 **Q. I am getting "Exceeded maximum connections."**
 
-      File "/usr/local/lib/python2.7/dist-packages/playhouse/pool.py", line 127, in _connect
+      File "/usr/local/lib/python2.7/dist-packages/playhouse/pool.py", line 127,
+        in _connect
         raise ValueError('Exceeded maximum connections.')
     ValueError: Exceeded maximum connections.
 
