@@ -24,9 +24,9 @@ You'll see how this is useful later.
 Tokens are stored in a database table and are never deleted buy the application.
 
 An example:  
-`./whserver.py -g Jason  
-Generating authorization token for Jason  
-Authorization token for Jason is: GGz90TO6YlUZcKehFH9MImKfI7U1LcME`
+`./whserver.py -g Jason`  
+`Generating authorization token for Jason`  
+`Authorization token for Jason is: GGz90TO6YlUZcKehFH9MImKfI7U1LcME`
 
 Now, I can set my webhook to point to `http://hostname|ip:port/GGz90TO6YlUZcKehFH9MImKfI7U1LcME`
 
