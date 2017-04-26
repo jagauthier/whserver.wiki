@@ -1,7 +1,6 @@
 ## Command line options ##
 
 As I mentioned, this is very similiar to RocketMap. If you're familiar with those, you will be familiar with these.
-Details are in line, below.
 
     usage: whserver.py [-h] [-cf CONFIG] [-H HOST] [-P PORT] [--db-type DB_TYPE]
                        [-cd] [--db-name DB_NAME] [--db-user DB_USER]
