@@ -1,3 +1,5 @@
+For every call, an existing token is checked.  Invalid tokens are rejected, and no data is inserted.
+
 Report existing tokens in the database:  
 `whserver.py -l`  
 
@@ -20,3 +22,6 @@ Remove a token:
     Token revoked.
 
 
+Tokens are stored in a database table and are never deleted by the application. It's always a good idea to make backups of your databases.
+
+If you are scanning multiple cities, you could assign one token per city for organization, or other interesting information.  Of you can assign just one.
