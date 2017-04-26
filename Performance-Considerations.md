@@ -25,4 +25,4 @@ This option will retrieve the pokemon webhook, forward it on, but not store it i
 A good balance between db-threads and pokemon-inserts should allow for some good scalablity,
 One thing worth noting:  If you set pokemon-inserts too high (no quantifiable number avaialable) your map may lose data when you have to stop/restart it.  Those pokemon are unwritten until the threshold is met.
 
-
+You can figure out which options work best for by [testing it out](https://github.com/jagauthier/whserver/wiki/Testing-It-Out)
