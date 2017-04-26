@@ -8,8 +8,8 @@ Report existing tokens in the database:
     Token: vlYx6AxIy3YtsOjg4CnLISczgE3KZ1D6 Assigned: Mikey
 
 
-Add a token
-`whserver -g Jason`  
+Add a token  
+`whserver -g Jason`    
     Generating authorization token for Jason
     Authorization token for Jason is: GGz90TO6YlUZcKehFH9MImKfI7U1LcME
 
