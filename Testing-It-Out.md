@@ -19,18 +19,35 @@ Generate a token:
     Generating authorization token for Testing
     Authorization token for Jason is: GGz90TO6YlUZcKehFH9MImKfI7U1LcME
 
-Edit `testing_webhook.py`
-
-replace:  
-`TOKEN = 'TOKEN HERE'`  
-with:  
-`TOKEN 'GGz90TO6YlUZcKehFH9MImKfI7U1LcME'`
-(use your generated token)
-
 
 Launch it:
 `whserver.py -cf config/config-test.ini`   
 
-Run the tester:
-`test_webhook.py`
+Run the tester: 
+`test_webhook.py -w http://hostname:port/GGz90TO6YlUZcKehFH9MImKfI7U1LcME -l "lat,long"`  
+
+It worked? Now take a look at the options for fine tuning your test.
+
+    Usage: test_webhook.py [options]
+
+    Options:
+      -h, --help            show this help message and exit
+      -i ITERATIONS, --iterations=ITERATIONS
+                            Iterations to process.
+      -m MINUTES, --minutes=MINUTES
+                            Minutes to run.
+      -w WEBHOOK_URL, --webhook=WEBHOOK_URL
+                            Webhook url
+      -l LOCATION, --location=LOCATION
+                            Location
+      -v VARIANCE, --variance=VARIANCE
+                            Location variance
+      -d DELAY, --delay=DELAY
+                            delay between sends
+
+`Iterations` will loop through generating pokemon, pokestops, and gym data however many times you've specified.
+`Minutes` will end after the amount of minutes you specified in case you want to do a timed test, versus an iteration test.
+`Delay` will pause between iterations (.05 s by default)
+
+With these options, combined with running the application multiple times will be able to create a substantial load for you to benchmark your capabilities.
 
