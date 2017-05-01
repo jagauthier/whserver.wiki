@@ -9,7 +9,8 @@ As I mentioned, this is very similiar to RocketMap. If you're familiar with thos
                        [--db-threads DB_THREADS] [-g GENERATE]
                        [-ig IGNORE_POKEMON] [-l] [-np] [-nk] [-ng] [-ngd]
                        [-rs RUNTIME_STATISTICS] [-pd PURGE_DATA]
-                       [-pi POKEMON_INSERTS] [-r REVOKE] [-wh WEBHOOKS]
+                       [-pi POKEMON_INSERTS] [--process-threads PROCESS_THREADS]
+                       [-r REVOKE] [-wh WEBHOOKS]
                        [-whr WH_RETRIES] [-whbf WH_BACKOFF_FACTOR]
                        [--wh-threads WH_THREADS] [-whc WH_CONCURRENCY]
                        [-wht WH_TIMEOUT] [-whlfu WH_LFU_SIZE] [-v [filename.log]]
@@ -73,6 +74,9 @@ As I mentioned, this is very similiar to RocketMap. If you're familiar with thos
                             Number of pokemon to commit to the DB at once. Bulk
                             inserts are faster than singles. [env var:
                             WHSRV_POKEMON_INSERTS]
+      --process-threads PROCESS_THREADS
+                            Number of main workers threads; increase if the queue
+                            falls behind. [env var: WHSRV_PROCESS_THREADS]
       -r REVOKE, --revoke REVOKE
                             Revoke an authorization token. An identifying string
                             is required. [env var: WHSRV_REVOKE]
