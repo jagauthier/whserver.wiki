@@ -19,4 +19,10 @@ At the interval you've specified, the output will show:
     2017-04-26 14:15:41,177 [ print-stats][ process][   INFO] Dave: 72373
     2017-04-26 14:15:41,177 [ print-stats][ process][   INFO] Mike: 564575
     2017-04-26 14:15:41,177 [ print-stats][ process][   INFO] John: 224628
+    2017-04-26 14:15:41,177 [  proc-stats][ process][   INFO] --- Queue Info (Max) ---
+    2017-04-26 14:15:41,177 [  proc-stats][ process][   INFO] Process: 1
+    2017-04-26 14:15:41,177 [  proc-stats][ process][   INFO] Stats  : 2
+    2017-04-26 14:15:41,177 [  proc-stats][ process][   INFO] DB     : 38
+    2017-04-26 14:15:41,177 [  proc-stats][ process][   INFO] WH     : 0
+
 
