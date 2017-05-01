@@ -23,6 +23,9 @@ When considering the incoming transactions of pokemon, gyms, and gym details pok
 This option will retrieve the pokemon webhook, forward it on, but not store it in the database until the specified number of pokemon has been reached.  In my testing, pokemon can come as quickly.  Setting this up will increase insert performance drastically.
 
 A good balance between db-threads and pokemon-inserts should allow for some good scalablity,
-One thing worth noting:  If you set pokemon-inserts too high (no quantifiable number avaialable) your map may lose data when you have to stop/restart it.  Those pokemon are unwritten until the threshold is met.
+One thing worth noting:  If you set pokemon-inserts too high (no quantifiable number variable) your map may lose data when you have to stop/restart it.  Those pokemon are unwritten until the threshold is met.
+
+Also, in the realtime statistics, pay attention the the maximum queue.  Process and stat should be < 10.
+If process queue goes up, then increase --process-threads
 
 You can figure out which options work best for by [testing it out](https://github.com/jagauthier/whserver/wiki/Testing-It-Out).
