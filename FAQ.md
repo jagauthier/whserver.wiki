@@ -16,7 +16,6 @@ This is a connection limit issue inside peewee. It can be resolved with `--db-ma
 Seems to happen to me when I run inside a virtualenv.  I don't know why, and didn't spend any time trying to solve it.
 
 **Q.  DB queue is > 50 (xx); try increasing --db-threads**  
-
-Try increasing --db-threads
+This happens for a couple reasons.  First, try increasing --db-threads.  In the statistics output you can see your maximum queue.  It's also possible that when your pokemon table gets too large, the performance degrades.
 
 
