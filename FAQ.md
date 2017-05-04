@@ -25,8 +25,8 @@ I am still researching this issue, but it appears to be an OS issue, and not an 
 I've only run this webhook on Linux, and this message also shows up in the system logs:
 `TCP: Possible SYN flooding on port 5001. Sending cookies.  Check SNMP counters.`
 
-Check your TCP SYN backlog:
+Check your TCP SYN backlog:  
 `sudo sysctl net.ipv4.tcp_max_syn_backlog`
 
-Try setting it up:
+Try setting it up:  
 `sysctl -w net.ipv4.tcp_max_syn_backlog=1024`
